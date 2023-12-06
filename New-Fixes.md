@@ -1,1 +1,3 @@
-t
+-Should fix https://github.com/quentin452/privates-minecraft-modpack/issues/483
+
+-some bugfixes for EntityGoose
